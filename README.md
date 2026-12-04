@@ -1,66 +1,225 @@
-# Ex.No.10
-Content Creation (Reports, Articles, Case Studies, etc.) Using Prompt Patterns
+# Ex.No.10 – Content Creation (Reports, Articles, Case Studies, etc.) Using Prompt Patterns
 
-## Date:
-## Reg. No.
 
-## Aim:
-To demonstrate how various prompting techniques (query decomposition, decision-making, semantic filtering, etc.) can be employed to create content such as reports, articles, case studies, or creative works like comic books, using ChatGPT or similar models. The objective is to highlight how different prompt structures affect the content's quality, coherence, and structure.
+**Reg. No.:**   212225060233
 
-## Procedure:
-1.	Introduction to Prompt Patterns: Begin by understanding the following prompt patterns:
-○	Query Decomposition: Breaking down complex queries into smaller, actionable parts.
-○	Decision Making: Asking the model to choose between options or directions.
-○	Answer Engineering: Refining outputs by giving detailed instructions on how to structure or format the answer.
-○	Fact Check List: Ensuring the content is factually accurate, especially for reports or case studies.
-○	Tail Generation: Extending the content logically to create depth in storytelling or analysis.
-○	Menu Actions: Presenting multiple action choices and guiding the AI to select one.
-○	Semantic Filter: Applying filters to control the tone, style, and accuracy of the content.
-2.	Choosing the Content Type: Decide on the type of content you want to create. This could be:
-○	Reports (e.g., industry analysis, sustainability reports, etc.)
-○	Case Studies (e.g., business solutions, technological innovations)
-○	Articles (e.g., opinion pieces, educational articles)
-○	Creative Content (e.g., comic book story, short stories, video scripts)
-3.	For example, you could choose a business report on market trends, a case study on a successful startup, or even a story-based prompt like creating a fictional world for a comic.
-4.	Creating the Prompts:
-○	Start with simple prompts to generate initial content.
-○	Gradually refine the prompts, moving toward more complex techniques like decision-making (asking the model to pick one of several options), tail generation (extending the narrative), and semantic filtering (adjusting style or tone).
-5.	Generating and Refining Outputs: Use the model to generate initial drafts, and then refine the outputs using iterative adjustments:
-○	For a report, prompt the model with basic data, then ask for a deeper analysis and insights.
-○	For creative content, refine the initial story idea with specific details on characters, settings, or actions.
-6.	Review and Evaluation: After generating content, evaluate the outputs for:
-○	Coherence: Is the generated content logical and structured?
-○	Creativity/Originality: Is the content engaging and fresh?
-○	Accuracy: Is the content factually accurate (for reports and case studies)?
-○	Tone and Style: Does the content match the intended tone (formal, creative, educational)?
-________________________________________
-Test Case Scenarios for Content Generation: (USE ANY 2)
-content generation scenarios:
-1.	Business Report on Market Trends
-2.	Case Study on Business Success
-3.	Article on Climate Change
-4.	Creative Writing - Sci-Fi Short Story
-5.	Educational Report on Renewable Energy
-6.	Product Launch Announcement
-7.	Travel Blog Post
-8.	Research Paper on Artificial Intelligence
-9.	Interview Transcript for Documentary
-10.	Sustainability Practices in Fashion
-11.	How to Build an E-commerce Website
-12.	Social Issue Awareness Campaign
-13.	Artificial Intelligence Impact on Healthcare
-## Instructions:
-1.	Select a Topic: Choose a topic (e.g., market trends, climate change, sci-fi story) that interests you.
-2.	Use Basic Prompts: Start by crafting simple, general prompts to generate initial content.
-3.	Refine Your Prompts: Gradually introduce more complexity by adding details, refining the structure, and using different prompt techniques like decision making or semantic filtering.
-4.	Evaluate the Output: Review the generated content for clarity, creativity, and accuracy.
-5.	Iterate for Improvement: Based on the feedback, refine the prompts and regenerate the content as needed.
+## Aim
 
-## Deliverables:
-1.	First Draft: A basic draft of the report, case study, article, or story generated using simple prompts.
-2.	Refined Content: A more detailed and structured output, achieved by applying more advanced prompt techniques.
-3.	Multiple Versions: Different versions of the content, showing the effect of prompt changes on the output.
-4.	Final Version: The polished version of the content after incorporating feedback and refining the prompts.
+To demonstrate how different prompting techniques such as Query Decomposition, Decision Making, Answer Engineering, Fact Checklist, Tail Generation, Menu Actions, and Semantic Filtering can be used to generate high-quality content using ChatGPT or similar AI models.
 
-## Conclusion:
-By applying various prompting techniques, you can generate high-quality content for a wide range of use cases, from business reports and case studies to creative works like short stories and articles. This experiment demonstrates how structured prompting can guide AI models like ChatGPT to create coherent, accurate, and engaging outputs tailored to specific needs.
+## Procedure
+
+1. Understand different prompt patterns and their applications.
+2. Select two content generation scenarios.
+3. Create basic prompts to generate initial content.
+4. Refine the prompts using advanced prompting techniques.
+5. Generate multiple versions of the content.
+6. Evaluate the generated outputs based on clarity, accuracy, creativity, and structure.
+7. Prepare the final refined content.
+
+---
+
+# Test Case 1: Educational Report on Renewable Energy
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/90f51591-f91a-4f70-b954-fabc50eed093" />
+
+## 1. First Draft – Basic Prompt
+
+**Prompt Used:**
+
+"Write a short report about renewable energy, its types, advantages, and applications."
+
+**Generated Output:**
+
+Renewable energy is energy obtained from natural sources that are continuously replenished. The main types include solar energy, wind energy, hydropower, biomass, and geothermal energy.
+
+Renewable energy helps reduce pollution, saves natural resources, and provides a sustainable source of electricity. It is widely used in homes, industries, agriculture, and transportation.
+
+## 2. Refined Content Using Prompt Patterns
+
+**Prompt Used:**
+
+"Create a detailed educational report on renewable energy. Divide the content into introduction, types, working principles, advantages, applications, challenges, and conclusion. Explain each section using simple English and provide real-world examples."
+
+**Generated Output:**
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/7a91ed7d-d69e-4c75-8919-0756e9ce4cae" />
+
+### 1. Introduction
+
+Renewable energy is energy generated from natural sources that are continuously available in nature. It plays an important role in reducing environmental pollution and meeting future energy requirements.
+
+### 2. Types of Renewable Energy
+
+- **Solar Energy:** Energy obtained from sunlight using solar panels.
+- **Wind Energy:** Electricity generated using wind turbines.
+- **Hydropower:** Electricity produced using flowing or falling water.
+- **Biomass Energy:** Energy produced from organic materials.
+- **Geothermal Energy:** Energy obtained from heat inside the Earth.
+
+### 3. Working Principles
+
+Renewable energy systems convert natural energy into useful electrical or thermal energy. For example, solar panels convert sunlight into electricity using photovoltaic cells.
+
+### 4. Advantages
+
+- Reduces air pollution.
+- Saves fossil fuels.
+- Provides sustainable energy.
+- Creates employment opportunities.
+- Reduces greenhouse gas emissions.
+
+### 5. Applications
+
+- Electricity generation.
+- Solar street lights.
+- Water pumping systems.
+- Industrial power supply.
+- Electric vehicle charging.
+
+### 6. Challenges
+
+- High initial installation cost.
+- Dependence on weather conditions.
+- Energy storage requirements.
+- Land and infrastructure requirements.
+
+### 7. Conclusion
+
+Renewable energy is an important solution for building a cleaner and sustainable future. Using renewable energy sources can reduce pollution and protect natural resources for future generations.
+
+## 3. Multiple Versions Using Different Prompt Patterns
+
+| Prompt Pattern | Generated Improvement |
+|---|---|
+| Query Decomposition | Divided renewable energy into types, working principles, advantages, and applications. |
+| Decision Making | Selected solar energy as the most suitable example for a detailed explanation. |
+| Answer Engineering | Arranged the report with headings, subheadings, and bullet points. |
+| Fact Checklist | Checked the scientific correctness of the information and examples. |
+| Tail Generation | Extended the report by adding challenges and future developments. |
+| Menu Actions | Asked AI to provide additional sections such as applications, benefits, or limitations. |
+| Semantic Filter | Used simple English and an educational tone suitable for students. |
+
+## 4. Final Version
+
+### Title: Renewable Energy – A Step Towards a Sustainable Future
+
+Renewable energy is one of the most important technologies for meeting the world's increasing energy needs. It is obtained from natural sources such as sunlight, wind, water, biomass, and geothermal heat.
+
+Solar and wind energy are widely used renewable energy sources. Solar panels convert sunlight into electricity, while wind turbines convert wind energy into electrical energy.
+
+Renewable energy reduces environmental pollution, saves fossil fuels, and supports sustainable development. It is used in homes, industries, agriculture, and transportation.
+
+However, renewable energy systems also face challenges such as high installation costs, weather dependency, and energy storage requirements.
+
+In the future, improvements in energy storage, smart grids, and renewable technologies will help increase their efficiency and usage.
+
+**Therefore, renewable energy plays an important role in creating a clean, green, and sustainable future.**
+
+---
+
+# Test Case 2: Artificial Intelligence Impact on Healthcare
+
+## 1. First Draft – Basic Prompt
+
+**Prompt Used:**
+
+"Write an article about the impact of Artificial Intelligence in healthcare."
+
+**Generated Output:**
+
+Artificial Intelligence (AI) is changing the healthcare industry by helping doctors diagnose diseases, analyze medical images, monitor patients, and improve treatment planning.
+
+AI saves time, improves efficiency, and supports better healthcare services. However, data privacy, accuracy, and high implementation costs are some of its challenges.
+
+## 2. Refined Content Using Prompt Patterns
+
+**Prompt Used:**
+
+"Write a detailed educational article about the impact of Artificial Intelligence in healthcare. Include an introduction, applications, advantages, challenges, future scope, and conclusion. Use simple English, real-world examples, and a formal educational tone."
+
+**Generated Output:**
+
+### 1. Introduction
+
+Artificial Intelligence is a technology that enables computers to perform tasks that normally require human intelligence. In healthcare, AI helps medical professionals analyze information and make better decisions.
+
+### 2. Applications of AI in Healthcare
+
+- **Disease Detection:** AI helps analyze medical images to identify possible diseases.
+- **Medical Image Analysis:** AI assists in examining X-rays, CT scans, and MRI images.
+- **Virtual Health Assistants:** AI-powered systems answer basic health-related questions.
+- **Drug Discovery:** AI helps researchers study and identify potential new medicines.
+- **Patient Monitoring:** AI systems help monitor patient health information.
+
+### 3. Advantages
+
+- Improves the speed of medical data analysis.
+- Helps doctors in early disease detection.
+- Reduces repetitive administrative work.
+- Supports personalized treatment planning.
+- Improves hospital management.
+
+### 4. Challenges
+
+- Patient data privacy concerns.
+- High implementation costs.
+- Possibility of incorrect AI predictions.
+- Need for high-quality medical data.
+- Requirement for human supervision.
+
+### 5. Future Scope
+
+AI may support more accurate disease prediction, advanced medical research, robotic-assisted procedures, and improved patient monitoring.
+
+### 6. Conclusion
+
+Artificial Intelligence is transforming healthcare by improving medical analysis, supporting doctors, and making healthcare services more efficient. However, AI should be used responsibly with proper human supervision and data protection.
+
+## 3. Multiple Versions Using Different Prompt Patterns
+
+| Prompt Pattern | Generated Improvement |
+|---|---|
+| Query Decomposition | Divided the topic into applications, advantages, challenges, and future scope. |
+| Decision Making | Selected disease detection as the main application to explain in detail. |
+| Answer Engineering | Structured the article with headings and bullet points. |
+| Fact Checklist | Checked whether the examples and medical applications were scientifically reasonable. |
+| Tail Generation | Extended the article with future developments in healthcare technology. |
+| Menu Actions | Asked AI to suggest additional sections such as benefits, limitations, and ethical concerns. |
+| Semantic Filter | Used simple English with a formal and educational tone. |
+
+## 4. Final Version
+
+### Title: Impact of Artificial Intelligence in Healthcare
+
+Artificial Intelligence (AI) is playing an important role in transforming the healthcare industry. It helps doctors and medical professionals perform tasks more efficiently by analyzing large amounts of medical data.
+
+One of the major applications of AI is disease detection. AI systems can analyze medical images such as X-rays and MRI scans to assist doctors in identifying health conditions. AI is also used in patient monitoring, drug discovery, virtual health assistants, and hospital management.
+
+AI offers several advantages, including faster data analysis, improved efficiency, early detection support, and personalized treatment planning.
+
+However, AI also has certain challenges, such as patient data privacy, high implementation costs, and the possibility of incorrect predictions. Therefore, human supervision is essential when using AI in medical decision-making.
+
+In the future, AI is expected to support advanced medical research and improve healthcare services.
+
+**Thus, Artificial Intelligence is an important technology that supports the development of smarter, faster, and more efficient healthcare systems.**
+
+---
+
+# Review and Evaluation
+
+The generated contents were evaluated based on the following criteria:
+
+| Evaluation Criteria | Observation |
+|---|---|
+| Coherence | The content was logically organized with proper headings. |
+| Creativity / Originality | Different examples and explanations were generated. |
+| Accuracy | Important facts and technical concepts were reviewed. |
+| Tone and Style | Simple and formal educational language was maintained. |
+| Structure | The final content included introduction, main points, and conclusion. |
+
+# Result
+
+Thus, the experiment was successfully completed by generating an educational report on Renewable Energy and an article on the Impact of Artificial Intelligence in Healthcare using different prompt patterns. The generated content was refined through multiple prompting techniques to improve its clarity, accuracy, structure, and quality.
+
+# Conclusion
+
+This experiment helped us understand how different prompt engineering techniques can improve AI-generated content. By using techniques such as Query Decomposition, Decision Making, Answer Engineering, Fact Checklist, Tail Generation, Menu Actions, and Semantic Filtering, we can create well-structured, informative, and meaningful content using ChatGPT.
